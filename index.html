@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>URL Shortener</title>
+</head>
+
+<body>
+
+    <h1>Welcome to URL Shortener</h1>
+
+    <p>Convert your long URL into a short URL.</p>
+
+    <form method="POST">
+
+        <input
+            type="url"
+            name="long_url"
+            placeholder="Enter your URL"
+            required
+        >
+
+        <button type="submit">Generate Short URL</button>
+
+    </form>
+
+    {% if short_url %}
+        <h3>Your Short URL:</h3>
+        <a href="{{ short_url }}">{{ short_url }}</a>
+    {% endif %}
+
+</body>
+</html>
